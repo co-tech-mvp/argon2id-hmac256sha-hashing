@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { PinHashError } from "../src/errors.js";
-import { PEPPER_ENV } from "../src/pepper.js";
+import { PinHashError } from "./errors.js";
+import { PEPPER_ENV } from "./pepper.js";
 
 const PEPPER_LINE = new RegExp(`^(?:export\\s+)?${PEPPER_ENV}\\s*=\\s*(.*)$`);
 

@@ -3,7 +3,7 @@ import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { loadPepperEnv, pepperValueFromEnvFile } from "../cli/load-env.js";
+import { loadPepperEnv, pepperValueFromEnvFile } from "../src/load-pepper-env.js";
 import { encodePepper, generatePepper } from "../src/pepper.js";
 
 test("reads a quoted or exported pepper and ignores other lines", () => {
