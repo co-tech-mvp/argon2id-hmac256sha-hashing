@@ -1,0 +1,24 @@
+{
+  "name": "argon2id-hmac-sha256",
+  "version": "0.1.0",
+  "private": true,
+  "description": "POC for hashing a 6-digit PIN with HMAC-SHA256 and Argon2id.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node cli/run.js",
+    "demo": "node cli/run.js demo",
+    "generate-pepper": "node cli/run.js generate-pepper",
+    "hash": "node cli/run.js hash",
+    "verify": "node cli/run.js verify",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "argon2": "^0.45.3"
+  }
+}
